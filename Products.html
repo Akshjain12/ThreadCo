@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ThreadCo - The Catalogue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>ThreadCo</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="">Products</a></li>
+                <li><a href="product-details.html">Product Detail</a></li>
+                <li><a href="Contact.html">contact</a></li>
+                <li><a href="">Cart(0)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="Catalogue">
+            <h2>The Catalogue</h2>
+            <p>Fresh drops, every Friday. &nbsp;<strong>Limited stock. &nbsp;No restocks. &nbsp;</strong>Ever. &nbsp;
+            </p>
+            <p>Showing &nbsp;<strong>8 products</strong></p>
+        </section>
+
+        <div class="product-layout">
+            <section id="sidebar">
+                <h3>Filter By</h3>
+                <h4>Category</h4>
+                <ul>
+                    <li>
+                        <input type="checkbox" id="T">
+                        <label for="T"> T-Shirts</label>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="H">
+                        <label for="H"> Hoodies</label>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="CP">
+                        <label for="CP"> Cargo Pants</label>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="C">
+                        <label for="C"> Caps</label>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="A">
+                        <label for="A"> Accessories</label>
+                    </li>
+                </ul>
+
+                <h4>Price Range (₹)</h4>
+                <label for="min">Min :</label>
+                <input type="number" id="min" placeholder="1" min="0">
+                <br><br>
+                <label for="max">Max :</label>
+                <input type="number" id="max" placeholder="10" max="10">
+
+                <h4>Sort By</h4>
+
+                <select name="sort-by" id="sort-by">
+                    <option value="">Most Popular</option>
+                    <option value="">Price: Low to High</option>
+                    <option value="">Price: High to Low</option>
+                    <option value="">Newest First</option>
+                </select>
+                <br><br>
+
+                <button>Apply Filters</button>
+                <button>Clear All</button>
+            </section>
+
+            <section id="products">
+                <h2>All Products</h2>
+
+                <div class="grid">
+                    <article>
+                        <figure>
+                            <img src="Images/product 1.jpg" alt="Oversized Drop Tee Vol.3">
+                            <figcaption>Oversized Drop Tee Vol.3</figcaption>
+                        </figure>
+                        <h3>Oversized Drop Tee Vol.3</h3>
+                        <p>Category: T-Shirts</p>
+                        <p><strong>&#8377; 799</strong> <s>&#8377; 1199</s></p>
+                        <p><mark>33% OFF</mark></p>
+                        <a href="">View Details</a>
+                        <button type="submit">Add to Cart</button>
+                    </article>
+
+                    <article>
+                        <figure>
+                            <img src="Images/product 2.jpg" alt="Street Hoodie - Olive">
+                            <figcaption>Street Hoodie - Olive</figcaption>
+                        </figure>
+                        <h3>Street Hoodie - Olive</h3>
+                        <p>Category: Hoodies</p>
+                        <p><strong>&#8377; 1499</strong> <s>&#8377; 1999</s></p>
+                        <p><mark>25% OFF</mark></p>
+                        <a href="">View Details</a>
+                        <button type="submit">Add to Cart</button>
+                    </article>
+
+                    <article>
+                        <figure>
+                            <img src="Images/product 3.jpg" alt="Utility Cargo - Beige">
+                            <figcaption>Utility Cargo - Beige</figcaption>
+                        </figure>
+                        <h3>Utility Cargo - Beige</h3>
+                        <p>Category: Cargo Pants</p>
+                        <p><strong>&#8377; 1799</strong> <s>&#8377; 2499</s></p>
+                        <p><mark>28% OFF</mark></p>
+                        <a href="">View Details</a>
+                        <button type="submit">Add to Cart</button>
+                    </article>
+
+                    <article>
+                        <figure>
+                            <img src="Images/product 4.jpg" alt="TC 6-Panel Cap">
+                            <figcaption>TC 6-Panel Cap</figcaption>
+                        </figure>
+                        <h3>TC 6-Panel Cap</h3>
+                        <p>Category: Caps</p>
+                        <p><strong>&#8377; 499</strong> <s>&#8377; 699</s></p>
+                        <p><mark>28% OFF</mark></p>
+                        <a href="">View Details</a>
+                        <button type="submit">Add to Cart</button>
+                    </article>
+
+                    <article>
+                        <figure>
+                            <img src="Images/product 1.jpg" alt="Oversized Drop Tee Vol.3">
+                            <figcaption>Oversized Drop Tee Vol.3</figcaption>
+                        </figure>
+                        <h3>Oversized Drop Tee Vol.3</h3>
+                        <p>Category: T-Shirts</p>
+                        <p><strong>&#8377; 799</strong> <s>&#8377; 1199</s></p>
+                        <p><mark>33% OFF</mark></p>
+                        <a href="">View Details</a>
+                        <button type="submit">Add to Cart</button>
+                    </article>
+
+                    <article>
+                        <figure>
+                            <img src="Images/product 2.jpg" alt="Street Hoodie - Olive">
+                            <figcaption>Street Hoodie - Olive</figcaption>
+                        </figure>
+                        <h3>Street Hoodie - Olive</h3>
+                        <p>Category: Hoodies</p>
+                        <p><strong>&#8377; 1499</strong> <s>&#8377; 1999</s></p>
+                        <p><mark>25% OFF</mark></p>
+                        <a href="">View Details</a>
+                        <button type="submit">Sold Out</button>
+                    </article>
+
+                    <article>
+                        <figure>
+                            <img src="Images/product 3.jpg" alt="Utility Cargo - Beige">
+                            <figcaption>Utility Cargo - Beige</figcaption>
+                        </figure>
+                        <h3>Utility Cargo - Beige</h3>
+                        <p>Category: Cargo Pants</p>
+                        <p><strong>&#8377; 1799</strong> <s>&#8377; 2499</s></p>
+                        <p><mark>28% OFF</mark></p>
+                        <a href="">View Details</a>
+                        <button type="submit">Add to Cart</button>
+                    </article>
+
+                    <article>
+                        <figure>
+                            <img src="Images/product 4.jpg" alt="TC 6-Panel Cap">
+                            <figcaption>TC 6-Panel Cap</figcaption>
+                        </figure>
+                        <h3>TC 6-Panel Cap</h3>
+                        <p>Category: Caps</p>
+                        <p><strong>&#8377; 499</strong> <s>&#8377; 699</s></p>
+                        <p><mark>28% OFF</mark></p>
+                        <a href="">View Details</a>
+                        <button type="submit">Add to Cart</button>
+                    </article>
+                </div>
+
+            </section>
+        </div>
+
+        <section class="best-sellers comapare-best-sellers">
+            <h2>Compare Our Bestsellers</h2>
+            <p>Not sure which to pick? Here is a side-by-side breakdown.</p>
+
+            <div class="table-scroll">
+                <table>
+                    <tr>
+                        <th colspan="4">Product Comparison - Top 3 Picks</th>
+                    </tr>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Drop Tee Vol.3</th>
+                        <th>Street Hoodie</th>
+                        <th>Utility Cargo</th>
+                    </tr>
+                    <tr>
+                        <th rowspan="2">Pricing</th>
+                        <td>₹ 799</td>
+                        <td> ₹ 1499</td>
+                        <td>₹ 1799</td>
+                    </tr>
+                    <tr>
+                        <td><s>₹ 1199</s></td>
+                        <td><s>₹ 1999</s></td>
+                        <td><s>₹ 2499</s></td>
+                    </tr>
+                    <tr>
+                        <th>Material</th>
+                        <td>100% Cotton</td>
+                        <td>80% Cotton, 20% Polyester</td>
+                        <td>100% Cotton Twill</td>
+                    </tr>
+                    <tr>
+                        <th>Available Sizes</th>
+                        <td>S, M, L, XL, XXL</td>
+                        <td>S, M, L, XL</td>
+                        <td>28, 30, 32, 34, 36</td>
+                    </tr>
+                    <tr>
+                        <th>Rating</th>
+                        <td>★★★★★ 4.9</td>
+                        <td>★★★★☆ 4.7</td>
+                        <td>★★★★☆ 4.6</td>
+                    </tr>
+                    <tr>
+                        <th>Free Delivery</th>
+                        <td>Yes (above ₹ 499)</td>
+                        <td>Yes (above ₹ 499)</td>
+                        <td>Yes (above ₹ 499)</td>
+                    </tr>
+                    <tr>
+                        <th>Best For</th>
+                        <td>Everyday wear</td>
+                        <td>Winter & layering</td>
+                        <td>Street & utility style</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p id="rights">&copy; 2025 ThreadCo. All rights reserved.</p>
+        <em>Wear the Code. Live the Street.</em></p>
+        <nav>
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">Products</a></li>
+                <li><a href="">Contact</a></li>
+                <li><a href="">Privacy Policy</a></li>
+                <li><a href="">Terms & Conditions</a></li>
+            </ul>
+        </nav>
+
+        <p>
+            <a href="">Instagram</a>
+            &nbsp;|&nbsp;
+            <a href="">Twitter</a>
+            &nbsp;|&nbsp;
+            <a href="">YouTube</a>
+        </p>
+    </footer>
+</body>
+
+</html>
